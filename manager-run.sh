@@ -13,7 +13,7 @@ BLUE='\033[0;34m'
 NC='\033[0m'
 
 # Configuration
-COORDINATOR_IP="173.249.38.251"  # IP du serveur coordinator déployé
+COORDINATOR_IP="77.216.156.186"  # IP du serveur coordinator déployé
 COORDINATOR_PORT="80"répertoire
 BACKEND_PORT="8002"
 FRONTEND_PORT="3000"
